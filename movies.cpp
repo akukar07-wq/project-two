@@ -44,6 +44,10 @@ void Movies::prefixSearch(const vector<string> &prefixes)
             }
             cout<<endl;
             string doubleToString = to_string(matches[0].second).substr(0, 3);
+            if(matches[0].second == 10)
+            {
+                doubleToString = "10";
+            }
             finalStatements.push_back("Best movie with prefix "+prefix+" is: "+matches[0].first+" with rating " +doubleToString);
     }
     for(string statement:finalStatements)
