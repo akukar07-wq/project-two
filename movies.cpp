@@ -14,7 +14,7 @@ void Movies::printList()
 {
    for(auto it : movieList)
    {
-    cout<<it.first<< ","<<it.second<<endl;
+    cout<<it.first<< ", "<<it.second<<endl;
    }
 }
 void Movies::prefixSearch(const vector<string> &prefixes)
